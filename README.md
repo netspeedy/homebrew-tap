@@ -48,6 +48,16 @@ brew untap netspeedy/tap
 
 `brew untap` removes the tap and every formula in it, so leave it out while you're still using any of them.
 
+## Moving from the old taps
+
+Each tool used to have its own tap, such as `netspeedy/s3ctl`. Those repositories are gone, so a Mac that still has one gets errors from `brew update` and no more upgrades. Move it across by reinstalling from this tap, with the tool's name in place of `s3ctl`:
+
+```bash
+brew uninstall s3ctl
+brew untap netspeedy/s3ctl
+brew install netspeedy/tap/s3ctl
+```
+
 ## Available formulae
 
 | Formula | Description | Source |
@@ -59,7 +69,7 @@ brew untap netspeedy/tap
 
 ## About this tap
 
-Nobody edits the formulae here by hand. Each tool's release workflow rewrites its own file in `Formula/` for every stable release; release candidates aren't published here. Please open issues in the tool's own repository.
+Each tool's release workflow updates its own file in `Formula/` for every stable release; release candidates aren't published here. zquota, joflux and drydock write their whole formula, so change those in the tool's repository. s3ctl and s3mirror only update the version, URLs and checksums, so the rest of those two formulae is edited here. Please open issues in the tool's own repository.
 
 The banner at the top of this page and the repository's social preview image are generated. Edit the copy, layout or timing in `.github/scripts/build_readme_hero.py` and run it to rebuild `assets/homebrew-tap-readme-hero.svg` and `assets/homebrew-tap-social-card.png`; the card is uploaded by hand under Settings, since GitHub has no API for it. When a formula joins the tap, add the tool and its mark to `TOOLS` in that script. Run it with `uv run .github/scripts/build_readme_hero.py`, which installs the pinned fontTools it subsets the fonts with. The fonts come from assets.netspeedy.io, so the first run needs network access, and the card is rendered with headless Chrome or Chromium.
 
