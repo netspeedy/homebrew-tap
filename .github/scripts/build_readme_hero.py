@@ -513,8 +513,8 @@ TOOLS = [
         '<linearGradient id="joflux-markG" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#18A8FF" /><stop offset="0.56" stop-color="#4BD8FF" /><stop offset="1" stop-color="#F5B841" /></linearGradient><symbol id="joflux-mark" viewBox="0 0 64 64"><path d="M17 17h28c6 0 11 5 11 11s-5 11-11 11H30c-5 0-9 4-9 9s4 9 9 9h4" fill="none" stroke="url(#joflux-markG)" stroke-width="7" stroke-linecap="round" /><path d="M17 28h16c6 0 11 5 11 11S39 50 33 50h-3" fill="none" stroke="#F4F8FF" stroke-width="7" stroke-linecap="round" opacity="0.9" /></symbol>\n    ',
     ),
     (
-        "dry-dock",
-        '<linearGradient id="dry-dock-markG" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#18A8FF" /><stop offset="0.56" stop-color="#4BD8FF" /><stop offset="1" stop-color="#F5B841" /></linearGradient><symbol id="dry-dock-mark" viewBox="0 0 64 64"><path d="M14 15V37c0 7 5 12 12 12h12c7 0 12-5 12-12V15" fill="none" stroke="url(#dry-dock-markG)" stroke-width="7" stroke-linecap="round" /><path d="M23 29l3 7h12l3-7" fill="none" stroke="#F4F8FF" stroke-width="7" stroke-linecap="round" opacity="0.9" /></symbol>\n    ',
+        "drydock",
+        '<linearGradient id="drydock-markG" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#18A8FF" /><stop offset="0.56" stop-color="#4BD8FF" /><stop offset="1" stop-color="#F5B841" /></linearGradient><symbol id="drydock-mark" viewBox="0 0 64 64"><path d="M14 15V37c0 7 5 12 12 12h12c7 0 12-5 12-12V15" fill="none" stroke="url(#drydock-markG)" stroke-width="7" stroke-linecap="round" /><path d="M23 29l3 7h12l3-7" fill="none" stroke="#F4F8FF" stroke-width="7" stroke-linecap="round" opacity="0.9" /></symbol>\n    ',
     ),
 ]
 
@@ -606,7 +606,7 @@ CARD = {
     "headline": ("One tap for ", "every", " tool.", "One line to install."),
     "body": [
         [("Homebrew formulae for s3ctl, s3mirror, zquota, joflux", False)],
-        [("and dry-dock, each installed with ", False), ("brew install", True), (".", False)],
+        [("and drydock, each installed with ", False), ("brew install", True), (".", False)],
     ],
     "meta": ["TAP", "INSTALL", "UPGRADE", "TRUST"],
     "scene": scene_shelf,
