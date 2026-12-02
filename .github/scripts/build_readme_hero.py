@@ -516,6 +516,10 @@ TOOLS = [
         "drydock",
         '<linearGradient id="drydock-markG" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#18A8FF" /><stop offset="0.56" stop-color="#4BD8FF" /><stop offset="1" stop-color="#F5B841" /></linearGradient><symbol id="drydock-mark" viewBox="0 0 64 64"><path d="M14 15V37c0 7 5 12 12 12h12c7 0 12-5 12-12V15" fill="none" stroke="url(#drydock-markG)" stroke-width="7" stroke-linecap="round" /><path d="M23 29l3 7h12l3-7" fill="none" stroke="#F4F8FF" stroke-width="7" stroke-linecap="round" opacity="0.9" /></symbol>\n    ',
     ),
+    (
+        "cctx",
+        '<symbol id="cctx-mark" viewBox="0 0 64 64"><path d="M13 21L23.5 32L13 43" fill="none" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" stroke="#4BD8FF" /><path d="M32 21H51" fill="none" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" stroke="#4BD8FF" /><path d="M32 32H51" fill="none" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" stroke="#F5B841" /><path d="M32 43H51" fill="none" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" stroke="#4BD8FF" /></symbol>\n    ',
+    ),
 ]
 
 
@@ -543,7 +547,7 @@ def scene_shelf() -> tuple[list[str], str, str, list[tuple[float, float, float, 
     css, parts = [], []
     count = len(TOOLS)
     slot = 1 / count
-    xs = [668 + i * 110 for i in range(count)]
+    xs = [668 + i * 440 / (count - 1) for i in range(count)]
     y = 160
     prompt = "brew install netspeedy/tap/"
     px = 640
@@ -569,12 +573,12 @@ def scene_shelf() -> tuple[list[str], str, str, list[tuple[float, float, float, 
         parts.append(
             f'<g style="animation:lift{i} {SHELF_CYCLE:.1f}s ease-in-out infinite" '
             f'transform="translate(0 {num(-6 * rest)})">'
-            f'<rect x="{x - 33}" y="{y - 33}" width="66" height="66" rx="16" fill="none" '
+            f'<rect x="{num(x - 33)}" y="{y - 33}" width="66" height="66" rx="16" fill="none" '
             f'stroke="{AMBER}" stroke-width="1.6" opacity="{rest:.2f}" '
             f'style="animation:on{i} {SHELF_CYCLE:.1f}s ease-in-out infinite" />'
             + tool_tile(name, x, y, 52)
             + "</g>"
-            f'<text class="mono" x="{x}" y="{y + 72}" text-anchor="middle" font-size="10.5" '
+            f'<text class="mono" x="{num(x)}" y="{y + 72}" text-anchor="middle" font-size="10.5" '
             f'letter-spacing="1.4" fill="{INK_3}">{esc(name)}</text>'
             f'<text class="mono" x="{num(px + width)}" y="283" font-size="15" fill="{AMBER}" '
             f'opacity="{rest:.2f}" style="animation:on{i} {SHELF_CYCLE:.1f}s ease-in-out infinite">'
@@ -605,8 +609,8 @@ CARD = {
     "desc": "The netspeedy tools on a shelf, with the install command for each one typed in turn.",
     "headline": ("One tap for ", "every", " tool.", "One line to install."),
     "body": [
-        [("Homebrew formulae for s3ctl, s3mirror, zquota, joflux", False)],
-        [("and drydock, each installed with ", False), ("brew install", True), (".", False)],
+        [("Homebrew formulae for s3ctl, s3mirror, zquota, joflux,", False)],
+        [("drydock and cctx, each installed with ", False), ("brew install", True), (".", False)],
     ],
     "meta": ["TAP", "INSTALL", "UPGRADE", "TRUST"],
     "scene": scene_shelf,

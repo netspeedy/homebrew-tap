@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/homebrew-tap-readme-hero.svg" width="960" alt="homebrew-tap - one tap for every netspeedy tool. Homebrew formulae for s3ctl, s3mirror, zquota, joflux and drydock, each installed with brew install.">
+  <img src="assets/homebrew-tap-readme-hero.svg" width="960" alt="homebrew-tap - one tap for every netspeedy tool. Homebrew formulae for s3ctl, s3mirror, zquota, joflux, drydock and cctx, each installed with brew install.">
 </p>
 
 <p align="center">
@@ -67,10 +67,11 @@ brew install netspeedy/tap/s3ctl
 | [`zquota`](Formula/zquota.rb) | Z.ai quota monitor with terminal and JSON output | [netspeedy/zquota](https://github.com/netspeedy/zquota) |
 | [`joflux`](Formula/joflux.rb) | Bulk migration workflow for moving GitHub organizations to Forgejo or Codeberg | [netspeedy/joflux](https://github.com/netspeedy/joflux) |
 | [`drydock`](Formula/drydock.rb) | Prunes unused Docker images, build cache and volumes on a schedule | [netspeedy/drydock](https://github.com/netspeedy/drydock) |
+| [`cctx`](Formula/cctx.rb) | Switch Claude Code between profiles, one terminal at a time | [netspeedy/cctx](https://github.com/netspeedy/cctx) |
 
 ## About this tap
 
-Each tool's release workflow updates its own file in `Formula/` for every stable release; release candidates aren't published here. zquota, joflux and drydock write their whole formula, so change those in the tool's repository. s3ctl and s3mirror only update the version, URLs and checksums, so the rest of those two formulae is edited here. Please open issues in the tool's own repository.
+Each tool's release workflow updates its own file in `Formula/` for every stable release; release candidates aren't published here. zquota, joflux, drydock and cctx write their whole formula, so change those in the tool's repository. s3ctl and s3mirror only update the version, URLs and checksums, so the rest of those two formulae is edited here. Please open issues in the tool's own repository.
 
 The banner at the top of this page and the repository's social preview image are generated. Edit the copy, layout or timing in `.github/scripts/build_readme_hero.py` and run it to rebuild `assets/homebrew-tap-readme-hero.svg` and `assets/homebrew-tap-social-card.png`; the card is uploaded by hand under Settings, since GitHub has no API for it. When a formula joins the tap, add the tool and its mark to `TOOLS` in that script. Run it with `uv run .github/scripts/build_readme_hero.py`, which installs the pinned fontTools it subsets the fonts with. The fonts come from assets.netspeedy.io, so the first run needs network access, and the card is rendered with headless Chrome or Chromium.
 
