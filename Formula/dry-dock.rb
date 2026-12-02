@@ -1,8 +1,8 @@
 class DryDock < Formula
   desc "Prunes unused Docker images, build cache and volumes on a schedule"
   homepage "https://github.com/netspeedy/dry-dock"
-  url "https://github.com/netspeedy/dry-dock/releases/download/v0.1.0/dry-dock-0.1.0.tar.gz"
-  sha256 "b24b46db12121327945734d1b7ebe805b8b7a9f1c9c4eeb6105bd1399eb7cb3c"
+  url "https://github.com/netspeedy/dry-dock/releases/download/v0.2.0/dry-dock-0.2.0.tar.gz"
+  sha256 "6b95d4dae71165e7a7295de11c8eac84b21a7998b0d155d2756c9acea0f17d18"
   license "MIT"
 
   depends_on :macos
@@ -18,7 +18,8 @@ class DryDock < Formula
 
       A prune removes every stopped container, unused network, image no
       container uses, unused volume (named ones too) and all build cache.
-      Settings go in ~/.config/dry-dock/config.
+      Settings go in ~/.config/dry-dock/config, which the first run
+      creates with every setting commented out at its default.
     EOS
   end
 
@@ -28,6 +29,7 @@ class DryDock < Formula
     cron "0 * * * *"
     run_at_load true
     process_type :background
+    environment_variables DRY_DOCK_LOG: var/"log/dry-dock.log"
     log_path var/"log/dry-dock.log"
     error_log_path var/"log/dry-dock.log"
   end
