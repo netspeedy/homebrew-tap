@@ -23,7 +23,7 @@ brew install netspeedy/tap/zquota
 
 After that, `brew install <formula>` is enough for the others.
 
-> On recent Homebrew, new third-party taps require explicit trust. If installation is refused, run `brew trust netspeedy/tap` once, then install again.
+> Recent Homebrew won't install from a third-party tap until you trust it. If the install is refused, run `brew trust netspeedy/tap` once and try again.
 
 ## Try it
 
@@ -71,9 +71,9 @@ brew install netspeedy/tap/s3ctl
 
 ## About this tap
 
-Each tool's release workflow updates its own file in `Formula/` for every stable release; release candidates aren't published here. zquota, joflux, drydock and cctx write their whole formula, so change those in the tool's repository. s3ctl and s3mirror only update the version, URLs and checksums, so the rest of those two formulae is edited here. Please open issues in the tool's own repository.
+Each tool's release workflow updates its own file in `Formula/` for every stable release; release candidates aren't published here. zquota, joflux, drydock and cctx write their whole formula, so change those in the tool's repository. s3ctl and s3mirror only update the version, URLs and checksums, so edit the rest of those two here. Please open issues in the tool's own repository.
 
-The banner at the top of this page and the repository's social preview image are generated. Edit the copy, layout or timing in `.github/scripts/build_readme_hero.py` and run it to rebuild `assets/homebrew-tap-readme-hero.svg` and `assets/homebrew-tap-social-card.png`; the card is uploaded by hand under Settings, since GitHub has no API for it. When a formula joins the tap, add the tool and its mark to `TOOLS` in that script. Run it with `uv run .github/scripts/build_readme_hero.py`, which installs the pinned fontTools it subsets the fonts with. The fonts come from assets.netspeedy.io, so the first run needs network access, and the card is rendered with headless Chrome or Chromium.
+The banner and the social card come from `.github/scripts/build_readme_hero.py`. Change it there and rebuild both with `uv run .github/scripts/build_readme_hero.py`; you'll need `uv` and Chrome or Chromium. When a formula joins the tap, add the tool and its mark to `TOOLS` in that script. GitHub has no API for social previews, so the card is uploaded by hand in the repository settings.
 
 ## License
 
