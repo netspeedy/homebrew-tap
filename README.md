@@ -66,6 +66,7 @@ brew install netspeedy/tap/s3ctl
 | [`s3mirror`](Formula/s3mirror.rb) | Mirror buckets and objects between S3-compatible endpoints | [netspeedy/s3mirror](https://github.com/netspeedy/s3mirror) |
 | [`zquota`](Formula/zquota.rb) | Z.ai quota monitor with terminal and JSON output | [netspeedy/zquota](https://github.com/netspeedy/zquota) |
 | [`joflux`](Formula/joflux.rb) | Bulk migration workflow for moving GitHub organizations to Forgejo or Codeberg | [netspeedy/joflux](https://github.com/netspeedy/joflux) |
+| [`drydock`](Formula/drydock.rb) | Prunes unused Docker images, build cache and volumes on a schedule | [netspeedy/drydock](https://github.com/netspeedy/drydock) |
 
 ## About this tap
 
