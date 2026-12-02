@@ -71,9 +71,7 @@ brew install netspeedy/tap/s3ctl
 
 ## About this tap
 
-Each tool's release workflow updates its own file in `Formula/` for every stable release; release candidates aren't published here. zquota, joflux, drydock and cctx write their whole formula, so change those in the tool's repository. s3ctl and s3mirror only update the version, URLs and checksums, so edit the rest of those two here. Please open issues in the tool's own repository.
-
-The banner and the social card come from `.github/scripts/build_readme_hero.py`. Change it there and rebuild both with `uv run .github/scripts/build_readme_hero.py`; you'll need `uv` and Chrome or Chromium. When a formula joins the tap, add the tool and its mark to `TOOLS` in that script. GitHub has no API for social previews, so the card is uploaded by hand in the repository settings.
+Each formula follows its tool's stable releases; release candidates aren't published here. Please report problems in the tool's own repository.
 
 ## License
 
