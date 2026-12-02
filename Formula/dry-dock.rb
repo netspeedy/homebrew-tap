@@ -1,13 +1,14 @@
 class DryDock < Formula
   desc "Prunes unused Docker images, build cache and volumes on a schedule"
   homepage "https://github.com/netspeedy/dry-dock"
-  url "https://github.com/netspeedy/dry-dock/releases/download/v0.2.0/dry-dock-0.2.0.tar.gz"
-  sha256 "6b95d4dae71165e7a7295de11c8eac84b21a7998b0d155d2756c9acea0f17d18"
+  url "https://github.com/netspeedy/dry-dock/releases/download/v0.3.0/dry-dock-0.3.0.tar.gz"
+  sha256 "bd5ad6cefe2b527d9c6a31725ffd7a3d7f094bf8ec5c6f16f351312266a7b422"
   license "MIT"
 
   depends_on :macos
 
   def install
+    inreplace "dry-dock", /^LOG_FILE_DEFAULT=""$/, "LOG_FILE_DEFAULT=\"#{var}/log/dry-dock.log\""
     bin.install "dry-dock"
   end
 
@@ -20,6 +21,7 @@ class DryDock < Formula
       container uses, unused volume (named ones too) and all build cache.
       Settings go in ~/.config/dry-dock/config, which the first run
       creates with every setting commented out at its default.
+      Check on it with: dry-dock status
     EOS
   end
 
