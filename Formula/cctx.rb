@@ -1,27 +1,27 @@
 class Cctx < Formula
   desc "Switch Claude Code between profiles, one terminal at a time"
   homepage "https://github.com/netspeedy/cctx"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/netspeedy/cctx/releases/download/v0.1.1/cctx-darwin-arm64.tar.gz"
-      sha256 "7c27b41068d17f0fb0f58b9921d6fa1f07b1d4ecde8c7ab28460bdabd3fe9b01"
+      url "https://github.com/netspeedy/cctx/releases/download/v0.1.2/cctx-darwin-arm64.tar.gz"
+      sha256 "88c195a1666fa0d6ca73515fdd19eacce6e1c8df38e083e3912e9aa51bb79519"
     else
-      url "https://github.com/netspeedy/cctx/releases/download/v0.1.1/cctx-darwin-amd64.tar.gz"
-      sha256 "4b4bcecffaf809f60bb592959d49e4020376ec146d59ac863deb37d43057eba8"
+      url "https://github.com/netspeedy/cctx/releases/download/v0.1.2/cctx-darwin-amd64.tar.gz"
+      sha256 "3e1aa54a306cf2f5cd4ab587791752d1267d809c14e6bb06c75ec2488d0afa96"
     end
   elsif OS.linux?
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/netspeedy/cctx/releases/download/v0.1.1/cctx-linux-arm64.tar.gz"
-      sha256 "e06d733281ed197f274dc769875afa180d8f5def0eb4e2c2a704a40cd97ffcc2"
+      url "https://github.com/netspeedy/cctx/releases/download/v0.1.2/cctx-linux-arm64.tar.gz"
+      sha256 "054d615277d041c10b80d5dd1cbffb1e9570688945886c7ee46548e5c1925e6e"
     elsif Hardware::CPU.arm?
-      url "https://github.com/netspeedy/cctx/releases/download/v0.1.1/cctx-linux-armv7.tar.gz"
-      sha256 "647545f0adb151fbf682590a9ed660b7fd9fb7905aa5f8aa9c8e5ed768788551"
+      url "https://github.com/netspeedy/cctx/releases/download/v0.1.2/cctx-linux-armv7.tar.gz"
+      sha256 "6d47d0f592d45b799742151e0a4ce4a2d5906f8cc203e891cd671bb2a7368a69"
     else
-      url "https://github.com/netspeedy/cctx/releases/download/v0.1.1/cctx-linux-amd64.tar.gz"
-      sha256 "baa6c9b8e821d7d4d25c43fa5080d2ddc13852eca3186789d92fa1e5da163d14"
+      url "https://github.com/netspeedy/cctx/releases/download/v0.1.2/cctx-linux-amd64.tar.gz"
+      sha256 "f6d8e4c543fcb763377aef634cf1c69aece409da0efee0caac793095cc0f290a"
     end
   end
 
