@@ -12,9 +12,9 @@ were merged into this one.
   `createCommitOnBranch` (the tool's `github-commit.sh`), so GitHub signs it, and
   rebases and retries when another tool's formula landed first. Release
   candidates never update a formula.
-- zquota, joflux, drydock and cctx write their whole formula, so change those in
-  the tool's own repository. s3ctl and s3mirror only update the version, URLs
-  and checksums, so the rest of those two formulae is edited here.
+- joflux and cctx write their whole formula, so change those in the tool's own
+  repository. s3ctl and s3mirror only update the version, URLs and checksums,
+  so the rest of those two formulae is edited here.
 - When a formula joins the tap, add its row to the README's formula table (the
   description matches the formula's `desc`) and the tool to `TOOLS` in the
   banner generator, with its mark copied from that tool's own banner.

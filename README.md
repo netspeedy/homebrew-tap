@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/homebrew-tap-readme-hero.svg" width="960" alt="homebrew-tap - one tap for every netspeedy tool. Homebrew formulae for s3ctl, s3mirror, zquota, joflux, drydock and cctx, each installed with brew install.">
+  <img src="assets/homebrew-tap-readme-hero.svg" width="960" alt="homebrew-tap - one tap for every netspeedy tool. Homebrew formulae for s3ctl, s3mirror, joflux and cctx, each installed with brew install.">
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@ This is the Homebrew tap for the netspeedy command-line tools: one tap, with a f
 Install any of the formulae below by its full name, and Homebrew adds the tap the first time:
 
 ```bash
-brew install netspeedy/tap/zquota
+brew install netspeedy/tap/cctx
 ```
 
 After that, `brew install <formula>` is enough for the others.
@@ -28,12 +28,15 @@ After that, `brew install <formula>` is enough for the others.
 ## Try it
 
 ```bash
-brew install netspeedy/tap/zquota
-zquota --version
+brew install netspeedy/tap/cctx
+cctx version
 ```
 
 ```text
-zquota 0.1.4
+cctx
+  Version: v0.4.2
+  Commit: 8a32aafa08ee03cf35579709d8c9c12c7b7542a7
+  Built: 2026-12-14T01:47:50Z
 ```
 
 Each tool's README covers what to do next.
@@ -41,8 +44,8 @@ Each tool's README covers what to do next.
 ## Upgrade or remove
 
 ```bash
-brew upgrade zquota
-brew uninstall zquota
+brew upgrade cctx
+brew uninstall cctx
 brew untap netspeedy/tap
 ```
 
@@ -64,9 +67,7 @@ brew install netspeedy/tap/s3ctl
 |---|---|---|
 | [`s3ctl`](Formula/s3ctl.rb) | S3-compatible bucket provisioning and scoped credential automation | [netspeedy/s3ctl](https://github.com/netspeedy/s3ctl) |
 | [`s3mirror`](Formula/s3mirror.rb) | Mirror buckets and objects between S3-compatible endpoints | [netspeedy/s3mirror](https://github.com/netspeedy/s3mirror) |
-| [`zquota`](Formula/zquota.rb) | Z.ai quota monitor with terminal and JSON output | [netspeedy/zquota](https://github.com/netspeedy/zquota) |
 | [`joflux`](Formula/joflux.rb) | Bulk migration workflow for moving GitHub organizations to Forgejo or Codeberg | [netspeedy/joflux](https://github.com/netspeedy/joflux) |
-| [`drydock`](Formula/drydock.rb) | Prunes unused Docker images, build cache and volumes on a schedule | [netspeedy/drydock](https://github.com/netspeedy/drydock) |
 | [`cctx`](Formula/cctx.rb) | Switch Claude Code between profiles, one terminal at a time | [netspeedy/cctx](https://github.com/netspeedy/cctx) |
 
 ## About this tap
@@ -77,4 +78,4 @@ Each formula follows its tool's stable releases; release candidates aren't publi
 
 Copyright © 2026 [Simon Oakes](https://github.com/soakes). Released under the [MIT License](LICENSE).
 
-The formulae package unofficial community tools. They are not affiliated with, endorsed by, or sponsored by AWS, Amazon S3, OVHcloud or any other S3-compatible storage provider, Z.ai, GitHub, Forgejo, Codeberg, Docker or Apple.
+The formulae package unofficial community tools. They are not affiliated with, endorsed by, or sponsored by AWS, Amazon S3, OVHcloud or any other S3-compatible storage provider, GitHub, Forgejo or Codeberg.
