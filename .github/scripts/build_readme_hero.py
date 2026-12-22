@@ -505,16 +505,8 @@ TOOLS = [
         '<linearGradient id="s3mirror-markStroke" x1="10" y1="12" x2="54" y2="54" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#29C7FF" /><stop offset="0.5" stop-color="#9B73FF" /><stop offset="1" stop-color="#FF9F43" /></linearGradient><symbol id="s3mirror-mark" viewBox="0 0 64 64"><path d="M14 18c0-4 8-7 18-7s18 3 18 7-8 7-18 7-18-3-18-7Z" fill="none" stroke="url(#s3mirror-markStroke)" stroke-width="4" /><path d="M14 18v20c0 4 8 7 18 7s18-3 18-7V18" fill="none" stroke="url(#s3mirror-markStroke)" stroke-width="4" stroke-linecap="round" /><path d="M22 32h19m0 0-6-6m6 6-6 6" fill="none" stroke="#F5F8FC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /></symbol>\n    ',
     ),
     (
-        "zquota",
-        '<linearGradient id="zquota-markBar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00A592" /><stop offset="1" stop-color="#00897B" /></linearGradient><symbol id="zquota-mark" viewBox="0 0 64 64"><rect x="14" y="32" width="7" height="14" rx="2" fill="url(#zquota-markBar)" /><rect x="24" y="24" width="7" height="22" rx="2" fill="url(#zquota-markBar)" /><rect x="34" y="18" width="7" height="28" rx="2" fill="#FFB300" /><rect x="44" y="28" width="7" height="18" rx="2" fill="url(#zquota-markBar)" opacity="0.4" /><path d="M14 50 L50 50" stroke="#30414F" stroke-width="1.5" stroke-linecap="round" /></symbol>\n    ',
-    ),
-    (
         "joflux",
         '<linearGradient id="joflux-markG" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#18A8FF" /><stop offset="0.56" stop-color="#4BD8FF" /><stop offset="1" stop-color="#F5B841" /></linearGradient><symbol id="joflux-mark" viewBox="0 0 64 64"><path d="M17 17h28c6 0 11 5 11 11s-5 11-11 11H30c-5 0-9 4-9 9s4 9 9 9h4" fill="none" stroke="url(#joflux-markG)" stroke-width="7" stroke-linecap="round" /><path d="M17 28h16c6 0 11 5 11 11S39 50 33 50h-3" fill="none" stroke="#F4F8FF" stroke-width="7" stroke-linecap="round" opacity="0.9" /></symbol>\n    ',
-    ),
-    (
-        "drydock",
-        '<linearGradient id="drydock-markG" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#18A8FF" /><stop offset="0.56" stop-color="#4BD8FF" /><stop offset="1" stop-color="#F5B841" /></linearGradient><symbol id="drydock-mark" viewBox="0 0 64 64"><path d="M14 15V37c0 7 5 12 12 12h12c7 0 12-5 12-12V15" fill="none" stroke="url(#drydock-markG)" stroke-width="7" stroke-linecap="round" /><path d="M23 29l3 7h12l3-7" fill="none" stroke="#F4F8FF" stroke-width="7" stroke-linecap="round" opacity="0.9" /></symbol>\n    ',
     ),
     (
         "cctx",
@@ -609,8 +601,8 @@ CARD = {
     "desc": "The netspeedy tools on a shelf, with the install command for each one typed in turn.",
     "headline": ("One tap for ", "every", " tool.", "One line to install."),
     "body": [
-        [("Homebrew formulae for s3ctl, s3mirror, zquota, joflux,", False)],
-        [("drydock and cctx, each installed with ", False), ("brew install", True), (".", False)],
+        [("Homebrew formulae for s3ctl, s3mirror, joflux and cctx,", False)],
+        [("each installed with ", False), ("brew install", True), (".", False)],
     ],
     "meta": ["TAP", "INSTALL", "UPGRADE", "TRUST"],
     "scene": scene_shelf,
