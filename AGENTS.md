@@ -8,8 +8,10 @@ were merged into this one.
 ## Formulae
 
 - Each tool's Publish Homebrew Formula workflow writes only its own formula
-  here, on stable tags, as `netspeedybot`, and rebases and retries when another
-  tool's release pushed first. Release candidates never update a formula.
+  here, on stable tags, as `netspeedybot`. It commits through GitHub's
+  `createCommitOnBranch` (the tool's `github-commit.sh`), so GitHub signs it, and
+  rebases and retries when another tool's formula landed first. Release
+  candidates never update a formula.
 - zquota, joflux, drydock and cctx write their whole formula, so change those in
   the tool's own repository. s3ctl and s3mirror only update the version, URLs
   and checksums, so the rest of those two formulae is edited here.
