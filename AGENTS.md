@@ -8,7 +8,9 @@ were merged into this one.
 ## Formulae
 
 - Each tool's Publish Homebrew Formula workflow writes only its own formula
-  here, on stable tags, as `netspeedybot`. It commits through GitHub's
+  here, on stable tags, as `netspeedy[bot]` (cctx's as `netspeedybot` until it
+  moves to the netspeedy App), with a token limited to this repository. It
+  commits through GitHub's
   `createCommitOnBranch` (the tool's `github-commit.sh`), so GitHub signs it, and
   rebases and retries when another tool's formula landed first. Release
   candidates never update a formula.
@@ -18,7 +20,7 @@ were merged into this one.
 - When a formula joins the tap, add its row to the README's formula table (the
   description matches the formula's `desc`) and the tool to `TOOLS` in the
   banner generator, with its mark copied from that tool's own banner.
-- Nobody commits as `netspeedybot` by hand.
+- Nobody commits as `netspeedy[bot]` or `netspeedybot` by hand.
 
 ## Banner and social card
 
