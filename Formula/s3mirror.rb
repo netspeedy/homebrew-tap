@@ -3,9 +3,9 @@ class S3mirror < Formula
 
   desc "Mirror buckets and objects between S3-compatible endpoints"
   homepage "https://github.com/netspeedy/s3mirror"
-  url "https://github.com/netspeedy/s3mirror/archive/refs/tags/v1.4.2.tar.gz"
-  version "1.4.2"
-  sha256 "bab406a8e7007ba840bfb35a8922145889d969698ea75e3b97648b81614f2f9d"
+  url "https://github.com/netspeedy/s3mirror/archive/refs/tags/v1.4.3.tar.gz"
+  version "1.4.3"
+  sha256 "41b5c6fc534d288c5d8d42480b015f0274c1f3fd9b3a426d62c1568274a5678c"
   license "MIT"
   head "https://github.com/netspeedy/s3mirror.git", branch: "main"
 
