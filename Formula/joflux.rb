@@ -1,8 +1,8 @@
 class Joflux < Formula
   desc "Bulk migration workflow for moving GitHub organizations to Forgejo or Codeberg"
   homepage "https://github.com/netspeedy/joflux"
-  url "https://github.com/netspeedy/joflux/releases/download/v0.1.9/joflux-0.1.9-py3-none-any.whl"
-  sha256 "8471ef4e11f5dc84169ff60f56bf76dc61a2e625e05bf83479b026583d7ce57d"
+  url "https://github.com/netspeedy/joflux/releases/download/v0.1.10/joflux-0.1.10-py3-none-any.whl"
+  sha256 "0faf5285fa8077b4baedb0e5245a710fdff64fc6770fef3d81e9bc58a2b8656a"
   license "MIT"
 
   depends_on "python@3.13"
