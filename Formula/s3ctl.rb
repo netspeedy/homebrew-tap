@@ -1,27 +1,27 @@
 class S3ctl < Formula
   desc "S3-compatible bucket provisioning and scoped credential automation"
   homepage "https://github.com/netspeedy/s3ctl"
-  version "0.9.0"
+  version "0.10.0"
   license "MIT"
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/netspeedy/s3ctl/releases/download/v0.9.0/s3ctl-darwin-arm64.tar.gz"
-      sha256 "8a60d9e1ce3d8c0d581e5c711ec2e6a304ae42ccd846b87149bea08c3a7dd257"
+      url "https://github.com/netspeedy/s3ctl/releases/download/v0.10.0/s3ctl-darwin-arm64.tar.gz"
+      sha256 "7faef7b064deaa70294f747c2ab573bef2b1cce53d67cad1f3b30aea058b29fe"
     else
-      url "https://github.com/netspeedy/s3ctl/releases/download/v0.9.0/s3ctl-darwin-amd64.tar.gz"
-      sha256 "5313a90416fab8a94b628ccc16127326e3de66ba33e0d0fcd9f0d914a2416c35"
+      url "https://github.com/netspeedy/s3ctl/releases/download/v0.10.0/s3ctl-darwin-amd64.tar.gz"
+      sha256 "a4ec733ab92512ae8a59b36612538b7e4d35b20c30ce1e3099b507adff56d702"
     end
   elsif OS.linux?
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/netspeedy/s3ctl/releases/download/v0.9.0/s3ctl-linux-arm64.tar.gz"
-      sha256 "f70d5e525ef8327864f80b049ecdcb2066d6c3372683fb9bb3fd466890c60b64"
+      url "https://github.com/netspeedy/s3ctl/releases/download/v0.10.0/s3ctl-linux-arm64.tar.gz"
+      sha256 "6d337ad25f15741239c050499f18fbe218b049c85fa3d784caddc73bed5f6aa5"
     elsif Hardware::CPU.arm?
-      url "https://github.com/netspeedy/s3ctl/releases/download/v0.9.0/s3ctl-linux-armv7.tar.gz"
-      sha256 "3acb19eda22410f122519a704681b6ce80b430e1af7d9beee07f84540fe71b73"
+      url "https://github.com/netspeedy/s3ctl/releases/download/v0.10.0/s3ctl-linux-armv7.tar.gz"
+      sha256 "6486c7792cc7103c90056be922128e1bd3b3a837bd6667b65043347914aac8b1"
     else
-      url "https://github.com/netspeedy/s3ctl/releases/download/v0.9.0/s3ctl-linux-amd64.tar.gz"
-      sha256 "a3f2e9ccca06dd9ddef6888a58346acfd6fc0a777f2cec4eb41b98e596aa6070"
+      url "https://github.com/netspeedy/s3ctl/releases/download/v0.10.0/s3ctl-linux-amd64.tar.gz"
+      sha256 "360e0cfe087223d9444760969b4ea01afb8ad3c4ef88f6c80032babb0bc70712"
     end
   end
 
