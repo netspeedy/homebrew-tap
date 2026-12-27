@@ -5,7 +5,7 @@ class S3mirror < Formula
   homepage "https://github.com/netspeedy/s3mirror"
   url "https://github.com/netspeedy/s3mirror/archive/refs/tags/v1.5.0.tar.gz"
   version "1.5.0"
-  sha256 "7d054c440ea9171a7285c86500ef72efbf0c7fd5ecb7e2f5e4bf3cca8e5b90d9"
+  sha256 "cd3315f87510fb489138367531a49f614f3bd2ea212ed711784d92665b1f0545"
   license "MIT"
   head "https://github.com/netspeedy/s3mirror.git", branch: "main"
 
